@@ -2,6 +2,11 @@
 ## Subtitle
 Here is my documentation
 
+# Table of Contents
+* [Sample 1](#Title-of-my-document)
+* [Sample 2](#Title-of-my-document)
+
+
 | col1 | col2 | col3 | col4 |
 --- | --- | ---| --- | 
 | col1 text | col2 text | col3 text | col4 text |

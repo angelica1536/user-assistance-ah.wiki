@@ -6,3 +6,4 @@ Here is my documentation
 --- | --- | ---| --- | 
 | col1 text | col2 text | col3 text | col4 text |
 
+![sample schedule](https://github.com/angelica1536/user-assistance-ah/blob/main/Screen%20Shot%202022-05-16%20at%204.24.01%20AM.png)

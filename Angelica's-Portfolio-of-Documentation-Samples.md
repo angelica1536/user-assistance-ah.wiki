@@ -48,6 +48,9 @@ The calculator on your mobile phone can be used for basic mathematical calculati
 **3. Write concisely** - if you can omit words or phrases without changing the meaning, do so. 
 
 
+| **Good** | **Bad** | 
+--- | --- | 
+| col1 text | col2 text |
 
 
 

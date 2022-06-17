@@ -50,7 +50,7 @@ The calculator on your mobile phone can be used for basic mathematical calculati
 
 | **Good** | **Bad** | 
 --- | --- | 
-| col1 text | col2 text |
+| To receive the newsletter, enter your name and email address in the text box below.| If you'd like to receive the newsletter and any future emails regarding software updates and release notes, enter your name and current email address. If you're not interested in receiving any further communications, please do not enter your name and/or email address.|
 
 
 

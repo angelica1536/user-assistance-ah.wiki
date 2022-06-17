@@ -20,7 +20,7 @@ Here is my documentation
 ## How to Calculate Your Purchase Price Using Your iOs Calculator
 The calculator on your mobile phone can be used for basic mathematical calculations, including addition, subtraction, multiplication, and division.
 
-**To find the sum of your purchase using your mobile's calculator app: **
+**To find the sum of your purchase using your mobile's calculator app:**
 
 1. Tap the "Calculator" icon on your home screen. 
 2. Enter the numerical price of your first item. 

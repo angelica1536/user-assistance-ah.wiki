@@ -28,3 +28,12 @@ The calculator on your mobile phone can be used for basic mathematical calculati
 4. Enter the numerical price of your second item. 
 5. Tap the "=" button.
 
+
+# Sample Style Guide
+
+***
+
+
+
+
+

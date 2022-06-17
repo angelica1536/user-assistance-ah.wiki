@@ -3,7 +3,7 @@
 Here is my documentation
 
 # Table of Contents
-* [Sample 1](#Title-of-my-document)
+* [Sample 1](#Sample-Style-Guide)
 * [Sample 2](#Title-of-my-document)
 
 

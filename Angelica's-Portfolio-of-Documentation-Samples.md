@@ -41,9 +41,13 @@ The calculator on your mobile phone can be used for basic mathematical calculati
 * Bulleted lists
 * Numbered lists
 
+
 **2. Add visuals** (graphics, illustrations, diagrams, screenshots, charts, etc.)
 
+
 **3. Write concisely** - if you can omit words or phrases without changing the meaning, do so. 
+
+
 
 
 
